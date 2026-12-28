@@ -1,0 +1,2 @@
+# Aucune dependance pour utiliser ASA2Forti : bibliotheque standard de Python 3.10+.
+# No dependency at run time. Python 3.10+ standard library only.

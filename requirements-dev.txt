@@ -1,0 +1,4 @@
+# Optionnel, pour les tests / optional, tests only
+pytest
+playwright   # parcours navigateur, avec Chrome ou Chromium installe
+ruff

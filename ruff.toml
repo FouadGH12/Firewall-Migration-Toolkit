@@ -1,0 +1,14 @@
+line-length = 120
+target-version = "py310"
+
+[lint]
+select = ["E9", "F", "I", "B", "UP"]
+ignore = ["B904", "B905", "E731", "B007", "B023"]  # B023: closures here run inside the loop that defines them
+
+[lint.per-file-ignores]
+"test_*.py" = ["ALL"]
+"check_*.py" = ["ALL"]
+"asa2forti.py" = ["F403", "F405", "I001"]
+"flows.py" = ["F403"]
+"preflight.py" = ["F403"]
+"tests/*" = ["E402", "UP031", "F841"]
